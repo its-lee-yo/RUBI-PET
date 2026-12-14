@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUBI PET ♡</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="game">
+
+    <header>
+        <div>
+            <h1>RUBI PET <span>♡</span></h1>
+            <small>A LITTLE WORLD THAT NEVER STOPS</small>
+        </div>
+
+        <div class="clock">
+            <strong id="clock">00:00</strong>
+            <span id="date">Loading...</span>
+        </div>
+    </header>
+
+    <main class="console">
+
+        <div class="console-header">
+            <span>♥ RUBI'S FRIEND</span>
+            <span id="weather">☀️ SUNNY</span>
+        </div>
+
+        <section class="screen" id="screen">
+
+            <div class="sky" id="sky">
+                <div class="sun"></div>
+                <div class="cloud cloud1"></div>
+                <div class="cloud cloud2"></div>
+
+                <div class="scene-title" id="sceneTitle">
+                    A beautiful day
+                </div>
+
+                <div class="bunny" id="bunny">
+                    <div class="ear left"></div>
+                    <div class="ear right"></div>
+
+                    <div class="body"></div>
+
+                    <div class="head">
+                        <div class="eye left-eye"></div>
+                        <div class="eye right-eye"></div>
+                        <div class="nose"></div>
+                        <div class="cheek left-cheek"></div>
+                        <div class="cheek right-cheek"></div>
+                    </div>
+
+                    <div class="foot left-foot"></div>
+                    <div class="foot right-foot"></div>
+                </div>
+
+                <div class="ground"></div>
+
+                <div id="sleepText">Z z z...</div>
+            </div>
+
+            <div class="pet-info">
+                <strong id="petName">Nube</strong>
+                <span id="petMessage">¡Hola! Me alegra verte ♡</span>
+            </div>
+
+        </section>
+
+        <section class="stats">
+
+            <div class="stat">
+                <label>🍓 HUNGER</label>
+                <div class="bar"><div id="hungerBar"></div></div>
+                <span id="hungerValue">80</span>
+            </div>
+
+            <div class="stat">
+                <label>💗 HAPPINESS</label>
+                <div class="bar"><div id="happyBar"></div></div>
+                <span id="happyValue">85</span>
+            </div>
+
+            <div class="stat">
+                <label>⚡ ENERGY</label>
+                <div class="bar"><div id="energyBar"></div></div>
+                <span id="energyValue">90</span>
+            </div>
+
+            <div class="stat">
+                <label>🫧 HYGIENE</label>
+                <div class="bar"><div id="cleanBar"></div></div>
+                <span id="cleanValue">90</span>
+            </div>
+
+        </section>
+
+        <section class="actions">
+            <button onclick="feedPet()">🍓<span>FEED</span></button>
+            <button onclick="petBunny()">♡<span>PET</span></button>
+            <button onclick="playBunny()">⚽<span>PLAY</span></button>
+            <button onclick="sleepBunny()">🌙<span>SLEEP</span></button>
+            <button onclick="cleanBunny()">🫧<span>CLEAN</span></button>
+        </section>
+
+        <footer>
+            🪙 <strong id="coins">30</strong> COINS
+            <span id="saveStatus">LOCAL SAVE</span>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/game.js"></script>
+</body>
+</html>
